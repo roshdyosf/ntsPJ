@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ntsPJ API Documentation</title>
+  <style>
+    body{font-family:Inter, system-ui, -apple-system, Roboto, 'Segoe UI', Arial; max-width:980px; margin:24px auto; padding:0 16px; color:#222}
+    header{border-bottom:1px solid #eee;padding-bottom:12px;margin-bottom:18px}
+    h1{margin:0 0 6px 0}
+    .badge{display:inline-block;background:#eef;font-size:13px;padding:4px 8px;border-radius:6px}
+    nav{margin:16px 0}
+    a.card{display:block;padding:12px;border:1px solid #eee;border-radius:8px;margin-bottom:8px;text-decoration:none;color:inherit}
+    pre{background:#0b0b0b;color:#eee;padding:12px;border-radius:6px;overflow:auto}
+    footer{margin-top:32px;color:#666;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ntsPJ — API Documentation</h1>
+    <div class="badge">API base: <strong>/api/v1</strong></div>
+    <p style="margin:8px 0 0 0">Server-rendered views are at <code>/</code>. For the full API reference, see the Markdown file included in this repo.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Quick Links</h2>
+      <nav>
+        <a class="card" href="API.md">Open full API reference (Markdown)</a>
+        <a class="card" href="openapi.yaml">Open partial OpenAPI spec</a>
+      </nav>
+    </section>
+
+    <section>
+      <h2>Overview</h2>
+      <p>This project exposes REST endpoints for Tours, Users, Reviews and Bookings. Authentication uses JWT (cookies + Authorization header). The app includes security middleware and basic Stripe checkout integration.</p>
+    </section>
+
+    <section>
+      <h2>How to run locally</h2>
+      <pre><code>npm install
+# create .env (see README.md)
+npm run start</code></pre>
+    </section>
+
+    <section>
+      <h2>Useful examples</h2>
+      <p>Get top 3 cheapest tours (curl):</p>
+      <pre><code>curl "http://localhost:3000/api/v1/tours?sort=price&limit=3&fields=name,price,summary"</code></pre>
+    </section>
+
+    <section>
+      <h2>Notes for interviews</h2>
+      <ul>
+        <li>Mention Stripe webhook improvement for production.</li>
+        <li>File uploads are processed in-memory then resized with Sharp; consider cloud storage for production.</li>
+        <li>Security: uses helmet, xss-clean, express-mongo-sanitize and rate-limit.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Files: <a href="API.md">docs/API.md</a> · <a href="openapi.yaml">docs/openapi.yaml</a></p>
+    </footer>
+  </main>
+</body>
+</html>

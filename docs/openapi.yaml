@@ -1,0 +1,89 @@
+openapi: 3.0.0
+info:
+  title: ntsPJ API (partial)
+  version: 1.0.0
+  description: Partial OpenAPI spec for the ntsPJ project. Expand as needed.
+servers:
+  - url: http://localhost:3000
+paths:
+  /api/v1/tours:
+    get:
+      summary: Get list of tours
+      parameters:
+        - in: query
+          name: limit
+          schema:
+            type: integer
+        - in: query
+          name: sort
+          schema:
+            type: string
+        - in: query
+          name: fields
+          schema:
+            type: string
+      responses:
+        '200':
+          description: successful response
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/tours/{id}:
+    get:
+      summary: Get a tour by id
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: successful response
+  /api/v1/users/signup:
+    post:
+      summary: Signup a new user
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                email:
+                  type: string
+                password:
+                  type: string
+                passwordConfirm:
+                  type: string
+      responses:
+        '201':
+          description: Created
+  /api/v1/users/login:
+    post:
+      summary: Login
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                password:
+                  type: string
+      responses:
+        '200':
+          description: OK
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+security:
+  - bearerAuth: []

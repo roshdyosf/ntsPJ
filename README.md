@@ -99,5 +99,3 @@ Full API reference and a static web-doc are included in the repository under the
 
 - Markdown reference: [docs/API.md](docs/API.md)
 - Static web doc: [docs/index.html](docs/index.html)
-
-If you'd like, I can also add a short CONTRIBUTING or LICENSE file.

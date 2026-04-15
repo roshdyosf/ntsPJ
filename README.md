@@ -1,0 +1,96 @@
+# ntsPJ
+
+A Node.js + Express web application for tours, bookings, users, and reviews. Uses Pug for server-rendered views, MongoDB via Mongoose for persistence, and includes developer helper scripts and seed data.
+
+## Features
+
+- Tours CRUD + filtering, sorting and pagination
+- User authentication and authorization
+- Reviews and bookings
+- Pug-based server-rendered views (login, overview, tour pages)
+- Dev data import script (seed / clear database)
+
+## Tech Stack
+
+- Node.js (>=14)
+- Express
+- MongoDB + Mongoose
+- Pug templates
+- Stripe (payments)
+
+## Prerequisites
+
+- Install Node.js (v14+)
+- MongoDB or MongoDB Atlas connection string
+
+## Quick Start
+
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Create a `.env` file at the project root and set required environment variables. At minimum you will need:
+
+- `DATABASE_URL` (MongoDB connection string, may include `<db_password>` placeholder)
+- `PASSWORD` (to replace `<db_password>` in the sample script)
+- Other variables used by the app (JWT secret, email credentials, Stripe keys, etc.)
+
+Example `.env` snippet:
+
+```env
+DATABASE_URL=mongodb+srv://user:<db_password>@cluster0.mongodb.net/myDB
+PASSWORD=yourDbPassword
+JWT_SECRET=your_jwt_secret
+EMAIL_USERNAME=you@example.com
+EMAIL_PASSWORD=yourEmailPassword
+STRIPE_SECRET_KEY=sk_test_...
+```
+
+3. Run the app in development
+
+```bash
+npm run start
+```
+
+The `start` script uses `nodemon server.js` (see `package.json`).
+
+## Importing / Deleting Dev Data
+
+Seed or clear the database with the included script in `dev-data/data/import-dev-data.js`.
+
+```bash
+# Import sample data
+node dev-data/data/import-dev-data.js --import
+
+# Delete sample data
+node dev-data/data/import-dev-data.js --delete
+```
+
+The script reads the `tours.json`, `users.json`, and `reviews.json` files located alongside it.
+
+## Project Structure (high level)
+
+- `controllers/` — route handlers
+- `models/` — Mongoose models
+- `routes/` — Express routers
+- `views/` — Pug templates
+- `public/` — static assets (CSS, client JS, images)
+- `dev-data/data/` — sample JSON data and import script
+
+## Deploying
+
+Configure environment variables on your hosting platform (Heroku, Render, Vercel, etc.) and set `NODE_ENV=production`. Build client assets with `npm run build:client` if using the Parcel client pipeline.
+
+## Contributing
+
+- Update or add documentation, open issues, and create PRs. Keep commits focused and descriptive.
+
+## Files added
+
+- This README: [README.md](README.md)
+
+---
+
+If you'd like, I can also add a short CONTRIBUTING or LICENSE file.

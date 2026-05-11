@@ -1,5 +1,6 @@
+
 # ntsPJ
-<img width="1299" height="814" alt="Screenshot 2026-05-12 001445" src="https://github.com/user-attachments/assets/49f71cd3-b4da-460b-a630-84cba7e7b2ea" />
+<img width="1252" height="837" alt="image" src="https://github.com/user-attachments/assets/87470140-544b-43c5-b35b-60c96cb0a044" />
 
 
 A Node.js + Express web application for tours, bookings, users, and reviews. Uses Pug for server-rendered views, MongoDB via Mongoose for persistence, and includes developer helper scripts and seed data.
@@ -107,3 +108,8 @@ Full API reference and a static web-doc are included in the repository under the
 
 - Markdown reference: [docs/API.md](docs/API.md)
 - Static web doc: [docs/index.html](docs/index.html)
+<img width="1299" height="814" alt="Screenshot 2026-05-12 001445" src="https://github.com/user-attachments/assets/49f71cd3-b4da-460b-a630-84cba7e7b2ea" />
+<img width="1284" height="840" alt="image" src="https://github.com/user-attachments/assets/f0921b53-8755-4abb-96d8-e023aa818168" />
+<img width="1292" height="843" alt="image" src="https://github.com/user-attachments/assets/9389ddba-a94b-4171-9e80-49bfbe93a584" />
+<img width="1289" height="545" alt="image" src="https://github.com/user-attachments/assets/d9eecf31-4534-4f8a-9d9a-ea945f593b23" />
+<img width="753" height="253" alt="image" src="https://github.com/user-attachments/assets/d6187605-07e8-42f5-8b27-957478ecb702" />

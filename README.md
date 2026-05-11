@@ -1,6 +1,14 @@
 # ntsPJ
+<img width="1299" height="814" alt="Screenshot 2026-05-12 001445" src="https://github.com/user-attachments/assets/49f71cd3-b4da-460b-a630-84cba7e7b2ea" />
+
 
 A Node.js + Express web application for tours, bookings, users, and reviews. Uses Pug for server-rendered views, MongoDB via Mongoose for persistence, and includes developer helper scripts and seed data.
+## 📺 Project Demo
+
+
+[Watch the Demo]
+
+https://1drv.ms/v/c/3f9bae2b117d113d/IQC3n14j9d7jRr2RqPaZDgeBAdEDsKGO-vbuQ7vWgUOBVxA?e=4nnz3P
 
 ## Features
 
